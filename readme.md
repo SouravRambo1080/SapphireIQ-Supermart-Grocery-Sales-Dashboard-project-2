@@ -52,7 +52,7 @@ supermart-grocery-sales-dashboard/
 ├── data/
 │   └── Supermart Grocery Sales - Retail Analytics Dataset.csv
 ├── excel/
-│   └── SapphireIQ_Supermart_Grocery_Master_Dashboard_v2.xlsx
+│   └── SapphireIQ_Supermart_Grocery_Master_Dashboard.xlsx
 ├── docs/
 │   ├── BUSINESS_REQUIREMENTS.md
 │   ├── DATA_DICTIONARY.md
