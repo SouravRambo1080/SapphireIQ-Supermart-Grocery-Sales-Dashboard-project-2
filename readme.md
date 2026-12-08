@@ -50,8 +50,8 @@ supermart-grocery-sales-dashboard/
 ├── README.md
 ├── .gitignore
 ├── data/
-│   └── Supermart Grocery Sales Analytics Dataset.csv
-│   └── RAw dataset Supermart_Grocery_Master_Dashboard.xlsx
+│   └── RAW dataset Supermart Grocery Sales Analytics Dataset.csv
+│   └── Supermart Grocery completed Dashboard.xlsx
 ├── docs/
 │   ├── BUSINESS_REQUIREMENTS.md
 │   ├── DATA_DICTIONARY.md
