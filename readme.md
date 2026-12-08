@@ -50,17 +50,16 @@ supermart-grocery-sales-dashboard/
 ├── README.md
 ├── .gitignore
 ├── data/
-│   └── Supermart Grocery Sales - Retail Analytics Dataset.csv
-├── excel/
-│   └── SapphireIQ_Supermart_Grocery_Master_Dashboard.xlsx
+│   └── Supermart Grocery Sales Analytics Dataset.csv
+│   └── RAw dataset Supermart_Grocery_Master_Dashboard.xlsx
 ├── docs/
 │   ├── BUSINESS_REQUIREMENTS.md
 │   ├── DATA_DICTIONARY.md
 │   ├── EXECUTIVE_SUMMARY.md
 │   └── INSIGHTS_AND_RECOMMENDATIONS.md
-└── assets/
-    ├── dashboard_overview.png
-    └── category_and_discount_charts.png
+└── Images/
+    ├── dashboard.png
+    └── KPI's.png
 ```
 
 ---
