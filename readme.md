@@ -1,4 +1,4 @@
-# Supermart Grocery Sales Dashboard — SapphireIQ Internship Project
+# Supermart Grocery Sales Dashboard 
 
 An end-to-end retail analytics and executive dashboard project built for **Ram** during his **Data Science Internship at SapphireIQ**. Starting from **9,994** grocery sales transactions (`Jan 3, 2015 – Dec 30, 2018`), this project transforms raw order records into an interactive, management-ready Excel workbook (`SapphireIQ_Supermart_Grocery_Master_Dashboard_v2.xlsx`) backed by 6 native Excel PivotTables, dynamic KPI scorecards, 8 embedded charts (including pie charts and custom supermarket/grocery icons), and complete analytical documentation.
 
