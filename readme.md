@@ -61,12 +61,3 @@ supermart-grocery-sales-dashboard/
     ├── dashboard.png
     └── KPI's.png
 ```
-
----
-
-## How to Use & Refresh in Excel
-
-1. Open `excel/SapphireIQ_Supermart_Grocery_Master_Dashboard_v2.xlsx` in Microsoft Excel.
-2. Review KPIs and charts on **`Executive Dashboard`**.
-3. Go to **`Pivot Tables`**, click inside any PivotTable, and select **PivotTable Analyze → Insert Slicer** (`Category`, `Region`, `Year`, `City`, `Discount_Band`) for interactive filtering.
-4. Whenever `Raw Data` is updated, click **Data → Refresh All** to update all PivotTables and formulas.
